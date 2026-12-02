@@ -8,7 +8,7 @@ export const SITE: SiteConfig = {
   "shortName": "IPTVparaPC",
   "tagline": "IPTV para PC, Windows 10/11, Mac e Notebook em 4K sem travar",
   "homeTitle": "IPTV para PC: Assista no Windows, Mac e Notebook em 4K",
-  "homeDescription": "Assista IPTV no PC com Windows 10, Windows 11, Mac ou navegador. Compatível com IPTV Smarters PC, VLC Player e Web Player. Teste grátis de 5 horas pelo WhatsApp.",
+  "homeDescription": "IPTV para PC com Windows 10, Windows 11, Mac ou navegador. Rode no IPTV Smarters PC, VLC Player ou Web Player com teste grátis de 5 horas no WhatsApp.",
   "themeColor": "#08101c",
   "layoutVariant": "spotlight",
   "whatsappPhone": "5562982658713",
