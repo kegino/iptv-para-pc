@@ -101,23 +101,23 @@ p{margin:.6em 0}
 .breadcrumb [aria-current="page"]{color:#e0f2fe;font-weight:600}
 
 /* Hero */
-.hero{background:linear-gradient(180deg,rgba(16,24,40,.88) 0%,rgba(16,24,40,.72) 45%,rgba(16,24,40,.96) 100%),linear-gradient(160deg,#101828 0%,#1d3a5f 58%,#2563eb 100%);color:#fff;padding:64px 0 72px;position:relative;overflow:hidden}
+.hero{background:linear-gradient(180deg,rgba(16,24,40,.88) 0%,rgba(16,24,40,.72) 45%,rgba(16,24,40,.96) 100%),linear-gradient(160deg,#101828 0%,#1d3a5f 58%,#2563eb 100%);color:#fff;padding:48px 0 48px;position:relative;overflow:hidden}
 .hero .eyebrow{color:var(--accent3)}
 .hero h1{color:#fff}
 .hero h1 .hl{color:var(--accent3);white-space:nowrap}
 .hero p.lead{font-size:1.16rem;color:#e0f2fe;max-width:600px;line-height:1.6}
-.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center;position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:36px;align-items:center;position:relative;z-index:1}
 .btn{display:inline-block;background:var(--accent2);color:#0f172a;font-weight:800;padding:15px 26px;border-radius:14px;border:0;cursor:pointer;font-size:1.05rem;box-shadow:0 12px 28px rgba(56,189,248,.35);transition:transform .15s ease,box-shadow .15s ease}
 .btn:hover{background:#7dd3fc;text-decoration:none;transform:translateY(-2px)}
 .btn-outline{background:rgba(255,255,255,.06);color:#fff;border:2px solid rgba(125,211,252,.65);box-shadow:none}
 .btn-outline:hover{background:rgba(125,211,252,.14);transform:translateY(-2px)}
-.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 12px}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 10px}
 .hero-note{font-size:.92rem;color:#bae6fd}
-.trust-row{display:flex;gap:22px;flex-wrap:wrap;margin-top:26px;padding-top:20px;border-top:1px solid rgba(125,211,252,.18)}
+.trust-row{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid rgba(125,211,252,.18)}
 .trust-item{display:flex;flex-direction:column;gap:2px}
 .trust-item b{font-family:var(--font-display);font-size:1.25rem;color:#fff}
 .trust-item span{font-size:.85rem;color:#bae6fd}
-.hero-included{background:rgba(255,255,255,.07);border:1px solid rgba(125,211,252,.28);color:#f0f9ff;border-radius:var(--radius);padding:22px 26px;margin-top:28px;backdrop-filter:blur(6px)}
+.hero-included{background:rgba(255,255,255,.07);border:1px solid rgba(125,211,252,.28);color:#f0f9ff;border-radius:var(--radius);padding:18px 22px;margin-top:20px;backdrop-filter:blur(6px)}
 .hero-included p{color:#dbeafe}
 .hero-included p strong{color:#fff;font-family:var(--font-display);font-size:1.1rem}
 .check{list-style:none;padding:0;margin:10px 0}
@@ -152,13 +152,13 @@ p{margin:.6em 0}
 
 <style>
 /* Faixa de categorias */
-.cat-strip{background:var(--bg);padding:18px 0;border-top:1px solid rgba(125,211,252,.14)}
+.cat-strip{background:var(--bg);padding:12px 0;border-top:1px solid rgba(125,211,252,.14)}
 .cat-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .cat-row b{color:#fff;font-family:var(--font-display);font-size:.9rem;margin-right:6px}
 .cat-chip{color:#e0f2fe;background:rgba(255,255,255,.07);border:1px solid rgba(125,211,252,.3);padding:8px 15px;border-radius:999px;font-size:.88rem;font-weight:600;white-space:nowrap}
 
 /* Faixa de dispositivos e apps */
-.devices-strip{background:#fff;border-bottom:1px solid var(--border);padding:26px 0}
+.devices-strip{background:#fff;border-bottom:1px solid var(--border);padding:18px 0}
 .devices-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 .devices-row p{margin:0;font-weight:700;color:var(--ink);font-family:var(--font-display)}
 .device-list{display:flex;gap:22px;flex-wrap:wrap}
@@ -169,7 +169,7 @@ p{margin:.6em 0}
 .apps-row b{font-size:.82rem;color:var(--muted);align-self:center}
 
 /* Faixa de requisitos */
-.reqs{background:var(--bg);color:#e0f2fe;padding:26px 0}
+.reqs{background:var(--bg);color:#e0f2fe;padding:18px 0}
 .reqs-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
 .req{display:flex;gap:14px;align-items:flex-start}
 .req svg{width:30px;height:30px;flex:none;stroke:var(--accent3);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -177,10 +177,11 @@ p{margin:.6em 0}
 .req span{font-size:.92rem;color:#bae6fd}
 
 /* Sections */
-.section{padding:64px 0}
+.section{padding:40px 0}
+.section-slim{padding:26px 0}
 .section-alt{background:var(--soft)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:26px}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:18px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease}
 .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
 .card h3{margin-top:0}
 .card p{color:var(--muted)}
@@ -189,7 +190,7 @@ p{margin:.6em 0}
 .step-num{width:46px;height:46px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:1.25rem;margin-bottom:12px;box-shadow:0 8px 18px rgba(2,132,199,.35)}
 
 /* Tabela comparativa */
-.table-wrap{overflow-x:auto;border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);margin-top:26px}
+.table-wrap{overflow-x:auto;border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);margin-top:18px}
 table{width:100%;border-collapse:collapse;background:#fff;min-width:560px}
 th,td{border:1px solid #e2e8f0;padding:13px 14px;text-align:left;font-size:.98rem}
 th{background:var(--bg2);color:#fff;font-family:var(--font-display)}
@@ -219,7 +220,7 @@ td:first-child{font-weight:700;color:var(--ink)}
 .plans .card{padding-top:30px}
 
 /* FAQ accordion */
-.faq-list{margin-top:22px}
+.faq-list{margin-top:16px}
 .faq-item{border:1px solid var(--border);border-radius:14px;background:#fff;margin:10px 0;overflow:hidden;box-shadow:var(--shadow-sm)}
 .faq-q{width:100%;text-align:left;background:none;border:0;padding:18px 20px;font-size:1.05rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:var(--font-body)}
 .faq-q .faq-icon{color:var(--accent);font-size:1.3rem;line-height:1;flex:none;transition:transform .2s ease}
@@ -228,7 +229,7 @@ td:first-child{font-weight:700;color:var(--ink)}
 .faq-a[hidden]{display:none}
 
 /* Blog */
-.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:26px}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:18px}
 .blog-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease;display:flex;flex-direction:column}
 .blog-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
 .blog-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
@@ -239,12 +240,12 @@ td:first-child{font-weight:700;color:var(--ink)}
 .blog-kicker{font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 
 /* CTA band */
-.cta-band{background:radial-gradient(600px 300px at 80% 0%,rgba(56,189,248,.35),transparent 60%),linear-gradient(135deg,#1d3a5f,#2563eb);color:#fff;border-radius:24px;padding:44px 32px;text-align:center;margin:32px 0;box-shadow:var(--shadow)}
+.cta-band{background:radial-gradient(600px 300px at 80% 0%,rgba(56,189,248,.35),transparent 60%),linear-gradient(135deg,#1d3a5f,#2563eb);color:#fff;border-radius:24px;padding:30px 28px;text-align:center;margin:20px 0;box-shadow:var(--shadow)}
 .cta-band h2{color:#fff;margin-top:0}
 .cta-band p{color:#e0f2fe;max-width:560px;margin-left:auto;margin-right:auto}
 
 /* Footer */
-.site-footer{background:var(--bg);color:#dbeafe;padding:52px 0 26px;margin-top:20px}
+.site-footer{background:var(--bg);color:#dbeafe;padding:34px 0 22px;margin-top:0}
 .site-footer a{color:#7dd3fc}
 .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
 .footer-brand{font-family:var(--font-display);font-weight:800;font-size:1.25rem;color:#fff;margin:0 0 10px}
@@ -267,8 +268,9 @@ td:first-child{font-weight:700;color:var(--ink)}
   .nav.open{display:flex}
   .header-inner{flex-wrap:wrap}
   body{font-size:16px}
-  .section{padding:48px 0}
-  .hero{padding:48px 0 44px}
+  .section{padding:32px 0}
+  .section-slim{padding:22px 0}
+  .hero{padding:36px 0 32px}
   .trust-row{gap:16px}
   .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(16,24,40,.96);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px;align-items:center;justify-content:space-between;border-top:1px solid rgba(125,211,252,.25)}
   .mobile-cta .btn{flex:1;text-align:center;padding:13px 16px;font-size:.98rem}
@@ -382,7 +384,7 @@ td:first-child{font-weight:700;color:var(--ink)}
 <article class="card"><div class="step-num">3</div><h3>Abra o player no PC</h3><p>Abra o VLC, o Smarters ou o XCIPTV, entre com login Xtream Codes ou carregue a lista M3U e comece a assistir.</p></article>
 <article class="card"><div class="step-num">4</div><h3>Gostou? Pague com Pix</h3><p>Se o teste convencer você, escolha um plano e pague com Pix ou cartão. Ativação na hora, sem fidelidade.</p></article>
 </div><p><a href="/como-funciona/">Guia completo de como funciona</a> &nbsp;•&nbsp; <a href="/iptv-para-pc-windows/">Guia para Windows 10 e 11</a> &nbsp;•&nbsp; <a href="/teste/">Pedir o teste agora</a></p></div></section>
-<section class="section section-alt" aria-labelledby="pc-fraco-titulo"><div class="container"><h2 id="pc-fraco-titulo">PC fraco também roda?</h2><p>Na maioria dos casos, sim — desde que a internet esteja estável. IPTV no PC depende mais da conexão do que do processador: um computador modesto com boa internet assiste em Full HD sem problemas, enquanto um PC potente com Wi-Fi instável vai travar. Se o seu PC for mais antigo, prefira cabo de rede, feche programas pesados durante o jogo e comece em HD antes de subir para 4K. O teste grátis serve justamente para descobrir isso no seu equipamento, antes de pagar qualquer coisa.</p></div></section>
+<section class="section section-alt section-slim" aria-labelledby="pc-fraco-titulo"><div class="container"><h2 id="pc-fraco-titulo">PC fraco também roda?</h2><p>Na maioria dos casos, sim — desde que a internet esteja estável. IPTV no PC depende mais da conexão do que do processador: um computador modesto com boa internet assiste em Full HD sem problemas, enquanto um PC potente com Wi-Fi instável vai travar. Se o seu PC for mais antigo, prefira cabo de rede, feche programas pesados durante o jogo e comece em HD antes de subir para 4K. O teste grátis serve justamente para descobrir isso no seu equipamento, antes de pagar qualquer coisa.</p></div></section>
 
 <section class="section plans" aria-labelledby="planos-titulo"><div class="container"><div class="section-head"><p class="eyebrow">Planos</p><h2 id="planos-titulo">Planos depois do teste</h2></div><p>O teste é grátis. Se você gostar, estes são os planos — todos com os mesmos recursos, mudando só a duração e o preço:</p>
 <div class="cards">
@@ -407,8 +409,8 @@ td:first-child{font-weight:700;color:var(--ink)}
 <article class="blog-card"><img src="https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg" alt="Imagem do filme Interestelar" width="780" height="439" loading="lazy" style="object-position:center 25%"><div class="blog-card-body"><p class="blog-kicker">Windows 11</p><h3>IPTV para PC Windows 11: configuração e dicas</h3><p>IPTV para PC Windows 11: configuração, firewall, players compatíveis e ajustes para assistir sem travamentos.</p><a href="/blog/iptv-para-pc-windows-11/">Ler o artigo sobre IPTV para PC no Windows 11</a></div></article>
 </div>
 <p style="margin-top:18px"><a href="/blog/">Ver todos os artigos do blog</a></p></div></section>
-<section class="section" aria-labelledby="cta-titulo" style="padding-top:0"><div class="container"><div class="cta-band"><h2 id="cta-titulo">Quer testar antes de assinar?</h2><p>5 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos.</p><p><a class="btn" href="https://api.whatsapp.com/send?phone=5562982658713&amp;text=Ol%C3%A1,%20Gostaria%20de%20falar%20sobre%20o%20iptv%20para%20pc">Pedir teste grátis no WhatsApp</a></p><p>Atendimento pelo WhatsApp — sem cadastro com cartão.</p></div></div></section>
-<section class="section" aria-labelledby="fecho-titulo" style="padding-top:0"><div class="container"><h2 id="fecho-titulo">Comece pelo teste, não pela assinatura</h2><p>Um teste bem feito responde em uma noite o que nenhuma propaganda responde: a qualidade na sua internet, no seu aparelho, no seu horário. Leia também <a href="/blog/iptv-para-pc-como-instalar/">IPTV para PC: Como Instalar Passo a Passo no Windows</a> e <a href="/iptv-para-pc-windows/">IPTV para PC Windows: Como Instalar e Configurar no Windows 10 e 11</a>.</p></div></section>
+<section class="section" aria-labelledby="cta-titulo" style="padding:16px 0 20px"><div class="container"><div class="cta-band"><h2 id="cta-titulo">Quer testar antes de assinar?</h2><p>5 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos.</p><p><a class="btn" href="https://api.whatsapp.com/send?phone=5562982658713&amp;text=Ol%C3%A1,%20Gostaria%20de%20falar%20sobre%20o%20iptv%20para%20pc">Pedir teste grátis no WhatsApp</a></p><p>Atendimento pelo WhatsApp — sem cadastro com cartão.</p></div></div></section>
+<section class="section" aria-labelledby="fecho-titulo" style="padding:16px 0 28px"><div class="container"><h2 id="fecho-titulo">Comece pelo teste, não pela assinatura</h2><p>Um teste bem feito responde em uma noite o que nenhuma propaganda responde: a qualidade na sua internet, no seu aparelho, no seu horário. Leia também <a href="/blog/iptv-para-pc-como-instalar/">IPTV para PC: Como Instalar Passo a Passo no Windows</a> e <a href="/iptv-para-pc-windows/">IPTV para PC Windows: Como Instalar e Configurar no Windows 10 e 11</a>.</p></div></section>
 </main>
 <div class="mobile-cta"><span class="price-tag">Teste grátis<small>5 horas • sem cartão</small></span><a class="btn" href="https://api.whatsapp.com/send?phone=5562982658713&amp;text=Ol%C3%A1,%20Gostaria%20de%20falar%20sobre%20o%20iptv%20para%20pc">Pedir no WhatsApp</a></div>
 <a class="whatsapp-float" href="https://api.whatsapp.com/send?phone=5562982658713&amp;text=Ol%C3%A1,%20Gostaria%20de%20falar%20sobre%20o%20iptv%20para%20pc" aria-label="Falar no WhatsApp sobre iptv para pc"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 1.9 6.5L4 29l7.7-1.9c1.8 1 3.9 1.5 6 1.5h.3c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 24.5c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C4.8 9.7 9.9 4.6 16 4.6S27.2 9.7 27.2 16 22.1 27.5 16 27.5zm6.2-8.2c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.5-.5-2.8-1.7-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.8s1.2 3.2 1.3 3.4c.2.2 2.3 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.7-.4z"/></svg></a>
