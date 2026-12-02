@@ -1,19 +1,18 @@
-import imgSemTravar from "@/assets/blog/iptv-sem-travar.webp";
-import imgComoEscolher from "@/assets/blog/como-escolher.webp";
-import imgSmartTv from "@/assets/blog/smart-tv.webp";
-import imgFutebol from "@/assets/blog/futebol.webp";
-import imgGuiaIptv from "@/assets/blog/guia-iptv.webp";
-import imgAppsIptv from "@/assets/blog/apps-iptv.webp";
-import imgIptv4k from "@/assets/blog/iptv-4k.webp";
-import imgIptvAndroid from "@/assets/blog/iptv-android.webp";
-import imgIptvLegal from "@/assets/blog/iptv-legal.webp";
-import imgIptvVsStreaming from "@/assets/blog/iptv-vs-streaming.webp";
-import imgPagamentoSeguro from "@/assets/blog/pagamento-seguro.webp";
+import imgPost0 from "@/assets/blog/gravar-iptv-no-pc.webp";
+import imgPost1 from "@/assets/blog/iptv-no-mac.webp";
+import imgPost2 from "@/assets/blog/iptv-no-notebook-como-assistir.webp";
+import imgPost3 from "@/assets/blog/iptv-no-pc-com-vlc.webp";
+import imgPost4 from "@/assets/blog/iptv-no-pc-windows-10.webp";
+import imgPost5 from "@/assets/blog/iptv-para-notebook-vs-desktop.webp";
+import imgPost6 from "@/assets/blog/iptv-para-pc-como-instalar.webp";
+import imgPost7 from "@/assets/blog/iptv-para-pc-fraco.webp";
+import imgPost8 from "@/assets/blog/iptv-para-pc-windows-11.webp";
+import imgPost9 from "@/assets/blog/melhores-players-iptv-para-pc.webp";
 import type { BlogPost } from "./types";
 
 export const POSTS: BlogPost[] = [
 {
-  "image": imgIptv4k,
+  "image": imgPost0,
   "slug": "gravar-iptv-no-pc",
   "title": "Como gravar IPTV no PC: programas e passo a passo",
   "seoTitle": "Como gravar IPTV no PC: programas e passo a passo | Blog IPTV para PC",
@@ -100,7 +99,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptv4k,
+  "image": imgPost1,
   "slug": "iptv-no-mac",
   "title": "IPTV no Mac: como assistir no macOS",
   "seoTitle": "IPTV no Mac: como assistir no macOS | Blog IPTV para PC",
@@ -187,7 +186,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptv4k,
+  "image": imgPost2,
   "slug": "iptv-no-notebook-como-assistir",
   "title": "IPTV no notebook: como assistir em qualquer lugar",
   "seoTitle": "IPTV no notebook: como assistir em qualquer lugar | Blog IPTV para PC",
@@ -272,7 +271,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost3,
   "slug": "iptv-no-pc-com-vlc",
   "title": "IPTV no PC com VLC: como configurar passo a passo",
   "seoTitle": "IPTV no PC com VLC: como configurar passo a passo | Blog IPTV para PC",
@@ -359,7 +358,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptv4k,
+  "image": imgPost4,
   "slug": "iptv-no-pc-windows-10",
   "title": "IPTV no PC Windows 10: guia de instalação e ajustes",
   "seoTitle": "IPTV no PC Windows 10: guia de instalação e ajustes | Blog IPTV para PC",
@@ -444,7 +443,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptv4k,
+  "image": imgPost5,
   "slug": "iptv-para-notebook-vs-desktop",
   "title": "IPTV para notebook ou desktop: qual é melhor?",
   "seoTitle": "IPTV para notebook ou desktop: qual é melhor? | Blog IPTV para PC",
@@ -531,7 +530,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptv4k,
+  "image": imgPost6,
   "slug": "iptv-para-pc-como-instalar",
   "title": "IPTV para PC: como instalar passo a passo no Windows",
   "seoTitle": "IPTV para PC: como instalar passo a passo no Windows | Blog IPTV para PC",
@@ -600,7 +599,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptv4k,
+  "image": imgPost7,
   "slug": "iptv-para-pc-fraco",
   "title": "IPTV para PC fraco: como assistir sem travar",
   "seoTitle": "IPTV para PC fraco: como assistir sem travar | Blog IPTV para PC",
@@ -687,7 +686,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptv4k,
+  "image": imgPost8,
   "slug": "iptv-para-pc-windows-11",
   "title": "IPTV para PC Windows 11: configuração e dicas",
   "seoTitle": "IPTV para PC Windows 11: configuração e dicas | Blog IPTV para PC",
@@ -774,7 +773,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgAppsIptv,
+  "image": imgPost9,
   "slug": "melhores-players-iptv-para-pc",
   "title": "Melhores players IPTV para PC em 2026",
   "seoTitle": "Melhores players IPTV para PC em 2026 | Blog IPTV para PC",
