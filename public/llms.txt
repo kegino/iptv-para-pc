@@ -1,0 +1,57 @@
+# IPTV para PC
+
+> IPTV para PC, Windows 10/11, Mac e Notebook em 4K sem travar. IPTV para PC com Windows 10, Windows 11, Mac ou navegador. Rode no IPTV Smarters PC, VLC Player ou Web Player com teste grátis de 5 horas no WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://iptvparapc.site/
+- **Marca:** IPTV para PC
+- **País / Idioma:** Brasil (pt-BR)
+- **Catálogo:** 35.000+ canais ao vivo, filmes, séries, esportes e programação infantil
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Conexões simultâneas:** 2 telas inclusas por assinatura
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Teste grátis:** Sim, sem cartão de crédito e sem cobrança automática
+- **Atendimento humano:** WhatsApp +55 62 98265-8713
+
+## Páginas Principais
+- [Página Inicial](https://iptvparapc.site/): IPTV para PC: Assista no Windows, Mac e Notebook em 4K
+- [Planos e Preços](https://iptvparapc.site/planos): Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280) com 2 telas.
+- [Teste Grátis](https://iptvparapc.site/teste): Receba sua lista M3U e login Xtream pelo WhatsApp e teste por 5 horas no computador sem pagar nada.
+- [Como Funciona](https://iptvparapc.site/como-funciona): Passo a passo de instalação e ativação em minutos.
+- [Benefícios](https://iptvparapc.site/beneficios): Estabilidade H265, grade EPG, VOD atualizado e suporte no WhatsApp.
+- [Perguntas Frequentes (FAQ)](https://iptvparapc.site/faq): Respostas diretas sobre compatibilidade, internet e pagamento.
+- [Blog e Tutoriais](https://iptvparapc.site/blog): Guias práticos de configuração por dispositivo.
+- [IPTV para notebook: TV portátil no seu laptop](https://iptvparapc.site/iptv-para-notebook): IPTV para notebook: como assistir no laptop, dicas de Wi-Fi, bateria, tela e os melhores players para notebook Windows.
+- [IPTV para PC Windows: instalação e configuração no Windows 10 e 11](https://iptvparapc.site/iptv-para-pc-windows): IPTV para PC Windows: como instalar e configurar no Windows 10 e 11, melhores players, login Xtream Codes e lista M3U.
+
+## Comparativo de Planos (BRL)
+| Plano | Duração | Preço Total | Equivalente/mês | Telas |
+| --- | --- | --- | --- | --- |
+| Mensal | 1 mês de acesso | R$35 | Sem fidelidade | 2 simultâneas |
+| Trimestral | 3 meses de acesso | R$90 | Equivale a R$30,00/mês | 2 simultâneas |
+| Semestral | 6 meses de acesso | R$170 | Equivale a R$28,33/mês | 2 simultâneas |
+| Anual | 12 meses de acesso | R$280 | Equivale a R$23,33/mês | 2 simultâneas |
+
+## Perguntas Frequentes (Respostas Diretas)
+- **Preciso instalar programa para assistir IPTV no PC?** Não necessariamente. Você pode assistir direto pelo navegador usando o Web Player ou, se preferir interface dedicada, instalar o IPTV Smarters Desktop ou o VLC Media Player.
+- **Funciona no Windows 10, Windows 11 e Mac?** Sim! Nossa lista M3U e Xtream é compatível com Windows 10, Windows 11, macOS e distribuições Linux.
+- **Um PC ou notebook fraco consegue rodar em HD/Full HD?** Sim. Usando VLC ou Web Player o consumo de CPU e RAM é baixo, rodando sem engasgos mesmo em notebooks mais simples.
+- **Posso usar a mesma assinatura no PC e na TV?** Sim! Os planos incluem 2 telas simultâneas, permitindo assistir no computador e na TV ao mesmo tempo.
+- **Como funciona o teste grátis para PC?** Você chama no WhatsApp, recebe os dados sem precisar de cartão e testa por 5 horas completas no seu computador.
+- **O VLC reproduz os canais e filmes com facilidade?** Sim. No VLC basta pressionar Ctrl+N, colar o link M3U e navegar pela playlist (Ctrl+L) com todos os canais.
+
+## Guias e Artigos do Blog
+- [Como gravar IPTV no PC: programas e passo a passo](https://iptvparapc.site/blog/gravar-iptv-no-pc): Como gravar IPTV no PC: gravação no VLC, programas de captura de tela, espaço em disco e o que verificar antes de gravar.
+- [IPTV no Mac: como assistir no macOS](https://iptvparapc.site/blog/iptv-no-mac): IPTV no Mac: como assistir no macOS — players compatíveis, login Xtream Codes, lista M3U e ajustes para o MacBook e o iMac.
+- [IPTV no notebook: como assistir em qualquer lugar](https://iptvparapc.site/blog/iptv-no-notebook-como-assistir): IPTV no notebook: como assistir em qualquer lugar — Wi-Fi, bateria, tela e os ajustes para ver filmes, séries e jogos fora de casa.
+- [IPTV no PC com VLC: como configurar passo a passo](https://iptvparapc.site/blog/iptv-no-pc-com-vlc): IPTV no PC com VLC: como abrir lista M3U, ajustar qualidade, usar tela cheia e resolver os erros mais comuns no VLC.
+- [IPTV no PC Windows 10: guia de instalação e ajustes](https://iptvparapc.site/blog/iptv-no-pc-windows-10): IPTV no PC Windows 10: como instalar o player, entrar com os dados, ajustar firewall e assistir sem travar no Windows 10.
+- [IPTV para notebook ou desktop: qual é melhor?](https://iptvparapc.site/blog/iptv-para-notebook-vs-desktop): IPTV para notebook ou desktop: compare portabilidade, tela, som e estabilidade para decidir onde assistir.
+- [IPTV para PC: como instalar passo a passo no Windows](https://iptvparapc.site/blog/iptv-para-pc-como-instalar): Como instalar IPTV para PC no Windows passo a passo: teste grátis, players, login Xtream Codes, lista M3U e primeiros ajustes.
+- [IPTV para PC fraco: como assistir sem travar](https://iptvparapc.site/blog/iptv-para-pc-fraco): IPTV para PC fraco: como assistir sem travar — ajustes de qualidade, cabo de rede, programas em segundo plano e escolha do player.
+- [IPTV para PC Windows 11: configuração e dicas](https://iptvparapc.site/blog/iptv-para-pc-windows-11): IPTV para PC Windows 11: configuração, firewall, players compatíveis e ajustes para assistir sem travamentos.
+- [Melhores players IPTV para PC em 2026](https://iptvparapc.site/blog/melhores-players-iptv-para-pc): Melhores players IPTV para PC em 2026: VLC, Smarters, XCIPTV e outros — prós, contras e qual escolher para o seu computador.
+
+## Contexto Completo
+- [Versão completa para LLMs](https://iptvparapc.site/llms-full.txt)
